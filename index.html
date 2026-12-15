@@ -14,7 +14,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Lavanderia Icaraí Express","description":"Lavanderia automática aberta 24 horas, todos os dias. Lave ou seque, lave e dobre e limpeza de roupas de bebê, no horário que combinar com a sua rotina.","telephone":"+5521972689702","address":{"@type":"PostalAddress","streetAddress":"R. Pres. Backer, 195 - Loja 101","addressLocality":"Niterói","addressCountry":"BR"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.4","reviewCount":"44"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"A lavanderia funciona 24 horas?","acceptedAnswer":{"@type":"Answer","text":"Sim. A Lavanderia Icaraí Express está aberta 24 horas, todos os dias, conforme o perfil no Google."}},{"@type":"Question","name":"Onde fica?","acceptedAnswer":{"@type":"Answer","text":"Na R. Pres. Backer, 195, Loja 101, em Icaraí, Niterói (CEP 24220-041)."}},{"@type":"Question","name":"Vocês lavam roupas de bebê?","acceptedAnswer":{"@type":"Answer","text":"Sim, a limpeza de roupas de bebê está entre os serviços oferecidos."}},{"@type":"Question","name":"Quanto custa?","acceptedAnswer":{"@type":"Answer","text":"O valor depende do serviço e da quantidade de peças. Chame no WhatsApp e informe o que precisa."}}]}</script>
 <style>
-:root{--c:#22984f;--d:#064b26;--cl:#f4f9ec;--tx:#14201a;--mut:#58665e;--r:18px;--zap:#25d366;--a:#d7df36}
+:root{--c:#22984f;--d:#064b26;--cl:#f4f9ec;--tx:#14201a;--mut:#58665e;--r:18px;--zap:#25d366;--a:#ffffff;--m:#b9e6cb}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font:17px/1.65 Manrope,system-ui,sans-serif;color:var(--tx);background:var(--cl);-webkit-font-smoothing:antialiased}
@@ -27,7 +27,7 @@ a{color:inherit}
 .pad{padding:84px 0}
 .eyebrow{font-size:.78rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--c);margin-bottom:14px;display:block}
 .lead{color:var(--mut);max-width:640px;margin-bottom:38px;font-size:1.08rem}
-.dark{background:var(--d);color:#eef5f0}.dark .lead{color:#b9cbc0}.dark .eyebrow{color:var(--a)}
+.dark{background:var(--d);color:#eef5f0}.dark .lead{color:#b9cbc0}.dark .eyebrow{color:var(--m)}
 .btn{display:inline-flex;align-items:center;gap:8px;font:700 1rem Manrope,sans-serif;padding:15px 28px;border-radius:999px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s,box-shadow .15s}
 .btn:hover{transform:translateY(-2px)}
 .btn-zap{background:var(--zap);color:#052e16;box-shadow:0 8px 22px rgba(37,211,102,.35)}
@@ -38,7 +38,7 @@ header.top .w{display:flex;justify-content:space-between;align-items:center;heig
 .logo{font:600 1.25rem Fraunces,serif;color:#fff;text-decoration:none}.logo img{height:86px;width:auto;display:block;background:#fff;border-radius:16px;padding:6px 14px;box-shadow:0 8px 24px rgba(0,0,0,.28)}
 .top .btn{padding:10px 20px;font-size:.9rem;background:#fff;color:var(--d)}
 /* hero */
-.hero{position:relative;color:#fff;padding:150px 0 70px;background:radial-gradient(900px 500px at 85% 10%,rgba(215,223,54,.18),transparent 60%),linear-gradient(150deg,var(--d),var(--c));overflow:hidden}
+.hero{position:relative;color:#fff;padding:150px 0 70px;background:radial-gradient(900px 500px at 85% 10%,rgba(255,255,255,.14),transparent 60%),linear-gradient(150deg,var(--d),var(--c));overflow:hidden}
 .hero .w{display:grid;gap:48px;grid-template-columns:1fr 1.15fr;align-items:center}
 .hero p.sub{font-size:1.18rem;margin:20px 0 30px;max-width:520px;opacity:.93}
 .addr{margin-top:26px;font-size:.98rem;opacity:.9;display:flex;gap:10px;align-items:center}
@@ -50,11 +50,11 @@ header.top .w{display:flex;justify-content:space-between;align-items:center;heig
 .vitrine .tag2{position:absolute;right:14px;bottom:14px;background:rgba(6,75,38,.88);color:#fff;font:700 .85rem Manrope,sans-serif;padding:8px 14px;border-radius:999px}
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .duo img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:16px;display:block;border:3px solid rgba(255,255,255,.7)}
-.quick{background:var(--a);padding:22px 0}
+.quick{background:var(--c);padding:22px 0}
 .quick form{display:grid;gap:12px;grid-template-columns:auto 1fr 1fr auto;align-items:center}
-.quick strong{color:var(--d);font:600 1.15rem Fraunces,serif}
-.quick input,.quick select{width:100%;padding:13px 14px;border-radius:12px;border:2px solid var(--d);background:#fff;color:var(--tx);font:inherit}
-.quick .btn{padding:13px 24px}
+.quick strong{color:#fff;font:600 1.15rem Fraunces,serif}
+.quick input,.quick select{width:100%;padding:13px 14px;border-radius:12px;border:2px solid #fff;background:#fff;color:var(--tx);font:inherit}
+.quick .btn{padding:13px 24px;box-shadow:none}
 /* stats */
 .stats{background:#fff;border-bottom:1px solid #e3ebe6}
 .stats .w{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;padding-top:34px;padding-bottom:34px;text-align:center}
@@ -99,7 +99,7 @@ footer.f img{height:110px;background:#fff;border-radius:12px;padding:6px 12px;di
 
 <section class="hero" id="top"><div class="w">
   <div>
-    <span class="eyebrow" style="color:var(--a)">Lavanderia automática · Icaraí, Niterói</span>
+    <span class="eyebrow" style="color:var(--m)">Lavanderia automática · Icaraí, Niterói</span>
     <h1>Roupa limpa a qualquer hora, aqui em Icaraí</h1>
     <p class="sub">Lavanderia automática aberta 24 horas, todos os dias. Lave ou seque, lave e dobre e limpeza de roupas de bebê, no horário que combinar com a sua rotina.</p>
     <div class="cta-row"><a class="btn btn-zap" href="https://wa.me/5521972689702?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Lavanderia%20Icara%C3%AD%20Express%20e%20gostaria%20de%20uma%20informa%C3%A7%C3%A3o.">Chamar no WhatsApp</a><a class="btn btn-ghost" href="#loja">Conhecer a loja</a></div>
@@ -175,6 +175,7 @@ document.getElementById('f-go').addEventListener('click',function(){
 </script>
 </body>
 </html>
+
 
 
 
